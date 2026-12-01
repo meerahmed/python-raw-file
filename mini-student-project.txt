@@ -1,0 +1,20 @@
+#1. List : Store student Names
+students = ["Rahim Ali","Namira Sultana", "Sultana Afroz"]
+
+#2.Tuple: Store fixed information of student
+student_info = ("S101","Rahim",85)
+
+#3. Dictionany : Store student details
+
+student_details = {
+    "name": "Rahim Ali",
+    "department": "CSE",
+    "marks": 85
+}
+
+#4. Set : Store unique departments
+departments = {"CSE", "EEE","MBA", "AT"}
+
+#5. Function : Create a function for display student information
+
+def display_student():
